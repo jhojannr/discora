@@ -1,6 +1,6 @@
 # Discora Backend
 
-API NestJS modular de Discora. Esta carpeta es un proyecto npm independiente.
+API NestJS modular de Discora. Esta carpeta es un proyecto pnpm independiente y su `pnpm-lock.yaml` es el lockfile fuente.
 
 ## Sincronización con Discogs
 
