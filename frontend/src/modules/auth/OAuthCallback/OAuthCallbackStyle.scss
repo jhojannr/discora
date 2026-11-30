@@ -1,0 +1,12 @@
+.oauth-callback-layout {
+  min-height: 100vh;
+  background: #101216;
+}
+.oauth-callback-page {
+  min-height: 100vh;
+}
+.oauth-callback-page .q-card {
+  min-width: min(92vw, 420px);
+  background: #1b1e24;
+  color: #f5f1e8;
+}

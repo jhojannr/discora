@@ -1,0 +1,18 @@
+packages:
+  - frontend
+  - backend
+
+overrides:
+  call-bound: 1.0.4
+  get-intrinsic: 1.3.0
+  typed-array-buffer: 1.0.3
+
+allowBuilds:
+  "@parcel/watcher": true
+  core-js: true
+  electron-winstaller: true
+  esbuild: true
+  lightningcss: true
+  rolldown: true
+  unrs-resolver: true
+  vue-demi: true

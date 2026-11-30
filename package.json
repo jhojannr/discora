@@ -1,0 +1,17 @@
+{
+  "name": "discora",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discora: colección física de música con frontend Quasar y backend NestJS",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "pnpm run dev:backend & pnpm run dev:frontend",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter discora-backend start:dev",
+    "build": "pnpm -r build",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:backend": "pnpm --filter discora-backend build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint:check"
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Discora</title>
+  <desc id="desc">Logo de Discora: una etiqueta de vinilo dorada sobre fondo oscuro</desc>
+  <rect width="512" height="512" rx="96" fill="#111318"/>
+  <circle cx="256" cy="256" r="158" fill="#f5a400"/>
+  <circle cx="256" cy="256" r="124" fill="#17191f"/>
+  <circle cx="256" cy="256" r="43" fill="#f5a400"/>
+  <circle cx="256" cy="256" r="13" fill="#17191f"/>
+  <path d="M256 98a158 158 0 0 1 137 79" fill="none" stroke="#ffd36a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 414a158 158 0 0 1-137-79" fill="none" stroke="#b87500" stroke-width="10" stroke-linecap="round"/>
+  <text x="256" y="475" fill="#f7f3ea" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="middle" letter-spacing="3">DISCORA</text>
+</svg>

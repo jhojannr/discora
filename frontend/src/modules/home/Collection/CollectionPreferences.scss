@@ -1,0 +1,21 @@
+.collection-pagination {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+.list-mode .release-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.list-mode .release-card {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+}
+.list-mode .cover-art {
+  height: 110px;
+}
+.list-mode .q-card__actions {
+  align-self: center;
+  border: 0;
+}

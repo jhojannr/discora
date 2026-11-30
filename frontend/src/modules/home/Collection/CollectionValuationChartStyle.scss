@@ -1,0 +1,170 @@
+.valuation-chart {
+  padding: 17px;
+  background: #171719;
+  border: 1px solid #303034;
+  border-radius: 8px;
+}
+.valuation-chart-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+.valuation-chart-heading h3 {
+  margin: 6px 0 3px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.valuation-chart-heading p {
+  margin: 0;
+  color: #99928a;
+  font-size: 10px;
+}
+.valuation-periods {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  background: #202023;
+  border: 1px solid #303034;
+  border-radius: 6px;
+}
+.valuation-periods button {
+  border: 0;
+  border-radius: 4px;
+  padding: 6px 9px;
+  background: transparent;
+  color: #aaa39a;
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+.valuation-periods button:hover {
+  color: #f2eee6;
+}
+.valuation-periods button.selected {
+  background: #393024;
+  color: #f1c16d;
+}
+.valuation-chart-body {
+  margin-top: 12px;
+}
+.valuation-legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  color: #b9b2a9;
+  font-size: 9px;
+}
+.valuation-legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.valuation-legend i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.legend-low {
+  background: #b68b55;
+}
+.legend-median {
+  background: #f1bd59;
+}
+.legend-high {
+  background: #55c9a0;
+}
+.valuation-svg {
+  display: block;
+  width: 100%;
+  height: 260px;
+  overflow: visible;
+}
+.valuation-grid-line {
+  stroke: #303034;
+  stroke-width: 1;
+}
+.valuation-axis-label {
+  fill: #938d86;
+  font-size: 10px;
+}
+.valuation-line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.valuation-line--low {
+  stroke: #b68b55;
+  opacity: 0.75;
+}
+.valuation-line--median {
+  stroke: #f1bd59;
+  stroke-width: 2.5;
+}
+.valuation-line--high {
+  stroke: #55c9a0;
+  opacity: 0.75;
+}
+.valuation-point {
+  stroke: #171719;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.valuation-point--low {
+  fill: #b68b55;
+}
+.valuation-point--median {
+  fill: #f1bd59;
+}
+.valuation-point--high {
+  fill: #55c9a0;
+}
+.valuation-chart-empty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 20px;
+  border: 1px dashed #3a393b;
+  border-radius: 7px;
+  color: #e7b650;
+}
+.valuation-chart-empty strong {
+  color: #e9e3d8;
+  font-size: 12px;
+}
+.valuation-chart-empty p {
+  margin: 4px 0 0;
+  color: #a49d95;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.valuation-single-point-note {
+  margin: 2px 0 0;
+  color: #9b958e;
+  font-size: 10px;
+}
+@media (max-width: 600px) {
+  .valuation-chart {
+    padding: 12px;
+  }
+  .valuation-chart-heading {
+    flex-direction: column;
+  }
+  .valuation-periods {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .valuation-periods button {
+    flex: 1;
+    padding: 7px 3px;
+  }
+  .valuation-svg {
+    height: 210px;
+  }
+  .valuation-legend {
+    justify-content: flex-start;
+  }
+}
